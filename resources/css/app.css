@@ -1,0 +1,284 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .adminlte-body {
+        @apply bg-[#f4f6f9] text-slate-800;
+    }
+
+    .adminlte-wrapper {
+        @apply min-h-screen flex;
+    }
+
+    .adminlte-sidebar {
+        width: 250px;
+        @apply bg-[#343a40] text-[#c2c7d0] shadow-xl fixed inset-y-0 left-0 z-40 transform transition-transform duration-200;
+    }
+
+    .adminlte-sidebar-brand {
+        @apply h-[57px] border-b border-white/10 flex items-center px-4 font-semibold text-white;
+    }
+
+    .adminlte-sidebar-nav {
+        @apply p-3 space-y-1;
+    }
+
+    .adminlte-sidebar-link {
+        @apply flex items-center gap-2 px-3 py-2 rounded-md text-sm transition;
+    }
+
+    .adminlte-sidebar-link-active {
+        @apply bg-[#007bff] text-white shadow;
+    }
+
+    .adminlte-sidebar-link-inactive {
+        @apply hover:bg-white/10 hover:text-white;
+    }
+
+    .admin-alert-success {
+        @apply bg-emerald-50 border border-emerald-200 text-emerald-700 px-4 py-3 rounded-lg;
+    }
+
+    .admin-alert-error {
+        @apply bg-rose-50 border border-rose-200 text-rose-700 px-4 py-3 rounded-lg;
+    }
+
+    .admin-btn {
+        @apply inline-flex items-center justify-center px-4 py-2 rounded-md text-sm font-semibold transition shadow-sm;
+    }
+
+    .admin-btn-primary {
+        @apply admin-btn bg-[#007bff] text-white hover:bg-[#0069d9];
+    }
+
+    .admin-btn-success {
+        @apply admin-btn bg-[#28a745] text-white hover:bg-[#218838];
+    }
+
+    .admin-btn-warning {
+        @apply admin-btn bg-[#fd7e14] text-white hover:bg-[#e36d0a];
+    }
+
+    .admin-btn-danger {
+        @apply admin-btn bg-[#dc3545] text-white hover:bg-[#c82333];
+    }
+
+    .admin-btn-dark {
+        @apply admin-btn bg-[#343a40] text-white hover:bg-[#23272b];
+    }
+
+    .admin-btn-light {
+        @apply admin-btn bg-white text-slate-700 border border-slate-300 hover:bg-slate-50;
+    }
+
+    .admin-table-wrap {
+        @apply adminlte-card overflow-hidden;
+    }
+
+    .admin-table {
+        @apply w-full text-sm text-left text-slate-700;
+    }
+
+    .admin-table thead {
+        @apply bg-slate-50 text-slate-600 uppercase text-xs;
+    }
+
+    .admin-table th {
+        @apply px-4 py-3;
+    }
+
+    .admin-table td {
+        @apply px-4 py-3 border-t border-slate-100 align-top;
+    }
+
+    .adminlte-main {
+        @apply flex-1 min-w-0 md:ml-[250px];
+    }
+
+    .adminlte-topnav {
+        @apply h-[57px] bg-white border-b border-slate-200 flex items-center justify-between px-4 sticky top-0 z-30;
+    }
+
+    .adminlte-content-header {
+        @apply px-4 py-4 border-b border-slate-200 bg-white;
+    }
+
+    .adminlte-content {
+        @apply p-4;
+    }
+
+    .adminlte-card {
+        @apply bg-white border border-slate-200 rounded-md shadow-sm;
+    }
+
+    .adminlte-card-header {
+        @apply px-4 py-3 border-b border-slate-200 font-semibold text-slate-700;
+    }
+
+    .adminlte-card-body {
+        @apply p-4;
+    }
+
+    .adminlte-small-box {
+        @apply rounded-md text-white p-4 shadow-sm relative overflow-hidden;
+    }
+
+    .adminlte-small-box-title {
+        @apply text-sm opacity-90;
+    }
+
+    .adminlte-small-box-value {
+        @apply text-3xl font-bold mt-1;
+    }
+
+    .adminlte-small-box-foot {
+        @apply mt-3 text-xs font-medium opacity-90;
+    }
+}
+
+html[dir="rtl"] .adminlte-sidebar {
+    left: auto;
+    right: 0;
+}
+
+html[dir="rtl"] .adminlte-main {
+    margin-left: 0;
+    margin-right: 250px;
+}
+
+@media (max-width: 767px) {
+    html[dir="rtl"] .adminlte-main {
+        margin-right: 0;
+    }
+}
+
+@layer components {
+    .store-body {
+        @apply bg-slate-100 text-slate-800;
+    }
+
+    .store-shell {
+        @apply min-h-screen flex;
+    }
+
+    .store-sidebar {
+        width: 270px;
+        background: linear-gradient(180deg, #0f766e 0%, #0f4c81 100%);
+        @apply text-white p-4 fixed inset-y-0 left-0 z-30 overflow-y-auto shadow-xl;
+    }
+
+    .store-brand {
+        @apply block text-xl font-extrabold tracking-wide mb-5;
+    }
+
+    .store-sidebar-nav {
+        @apply space-y-2 mb-6;
+    }
+
+    .store-sidebar-link {
+        @apply block px-3 py-2 rounded-lg text-sm bg-white/10 hover:bg-white/20 transition;
+    }
+
+    .store-sidebar-link-active {
+        @apply bg-white text-teal-700 font-semibold;
+    }
+
+    .store-sidebar-title {
+        @apply text-xs uppercase tracking-widest text-white/70 mb-2;
+    }
+
+    .store-categories {
+        @apply space-y-2;
+    }
+
+    .store-category-link {
+        @apply block px-3 py-2 rounded-lg text-sm bg-black/10 hover:bg-black/20 transition;
+    }
+
+    .store-category-link-active {
+        @apply bg-amber-300 text-slate-900 font-semibold;
+    }
+
+    .store-main {
+        @apply flex-1 min-w-0 ml-[270px];
+    }
+
+    .store-topbar {
+        @apply sticky top-0 z-20 bg-white/95 backdrop-blur border-b border-slate-200 px-4 py-3 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3;
+    }
+
+    .store-topbar-title {
+        @apply text-xl font-bold text-slate-900;
+    }
+
+    .store-topbar-subtitle {
+        @apply text-sm text-slate-600;
+    }
+
+    .store-topbar-actions {
+        @apply flex flex-wrap items-center gap-2;
+    }
+
+    .store-lang-switch {
+        @apply inline-flex items-center gap-1 text-xs border border-slate-200 rounded-md p-1 bg-white;
+    }
+
+    .store-lang-switch a {
+        @apply px-2 py-1 rounded text-slate-600 hover:bg-slate-100;
+    }
+
+    .store-lang-switch a.active {
+        @apply bg-indigo-600 text-white;
+    }
+
+    .store-content {
+        @apply p-4 lg:p-6;
+    }
+
+    .store-filter-card {
+        @apply bg-white p-4 rounded-lg shadow-sm mb-6 flex flex-col md:flex-row gap-3 md:items-end border border-slate-200;
+    }
+
+    .store-product-card {
+        @apply bg-white rounded-xl shadow-sm overflow-hidden border border-slate-200 hover:shadow-md transition;
+    }
+
+    .store-btn-primary {
+        @apply inline-flex items-center justify-center px-4 py-2 rounded-md text-sm font-semibold bg-indigo-600 text-white hover:bg-indigo-700 transition;
+    }
+
+    .store-btn-light {
+        @apply inline-flex items-center justify-center px-4 py-2 rounded-md text-sm font-semibold border border-slate-300 text-slate-700 bg-white hover:bg-slate-50 transition;
+    }
+}
+
+html[dir="rtl"] .store-sidebar {
+    left: auto;
+    right: 0;
+}
+
+html[dir="rtl"] .store-main {
+    margin-left: 0;
+    margin-right: 270px;
+}
+
+@media (max-width: 1024px) {
+    .store-sidebar {
+        position: static;
+        width: 100%;
+        border-radius: 0 0 16px 16px;
+    }
+
+    .store-shell {
+        display: block;
+    }
+
+    .store-main {
+        margin-left: 0;
+    }
+
+    html[dir="rtl"] .store-main {
+        margin-right: 0;
+    }
+}
